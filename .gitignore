@@ -155,3 +155,13 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# IDE
+.idea/
+
+# electerm копирует виджет как есть и не запускает npm install,
+# поэтому runtime-зависимости хранятся в репозитории
+!node_modules/
+!node_modules/**
+# этот шим electerm генерирует сам
+node_modules/@electerm/widget-api/

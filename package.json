@@ -1,0 +1,31 @@
+{
+  "name": "electerm-plugin-ports",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saved SSH port forwarding rules and SOCKS5 tunnels for electerm",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-sqlite --test test/*.test.js"
+  },
+  "dependencies": {
+    "@electerm/ssh2": "1.26.1",
+    "socksv5-server": "1.0.2"
+  },
+  "electerm": {
+    "id": "port-forwarding",
+    "name": "Port Forwarding",
+    "description": "Saved local, remote and SOCKS5 tunnels through your SSH bookmarks, switched on and off independently of terminal tabs.",
+    "version": "1.0.0",
+    "type": "instance",
+    "singleInstance": true,
+    "autoRun": true,
+    "ui": "ui/index.html",
+    "i18n": {
+      "ru_ru": {
+        "name": "Проброс портов",
+        "description": "Сохранённые туннели (локальные, удалённые и SOCKS5) через SSH-закладки. Включаются и выключаются независимо от вкладок."
+      }
+    }
+  }
+}
